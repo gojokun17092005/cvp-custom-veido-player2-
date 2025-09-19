@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Icons"
+      rel="stylesheet">
+    <title>-Custom Veido Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section>
+        <div class="container">
+            <div id="veieo-player">
+                <video src="veido1.mp4" id="main-veido" controls></video>
+                <div class="progressAreaTime">0:00</div>
+                <div class="controls">
+                    <div class="progress-area">
+                        <div class="progress-bar">
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="controls-list">
+                        
+
+                        <div class="controls-left">
+                            <span class="icon">
+                                <i class="material-icons fast-rewind"> replay_10</i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons Play_pause"> play_arrow</i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons fast-forward"> forward_10</i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons volume"> volume_up</i>
+                                <input type="range" min="0" max="100"  class="volume_range">
+                            </span>
+                            <div class="timer">
+                                <span class="current">0:00</span> / <span class="duration">0:00</span>
+                            </div>
+                        </div>
+
+
+                        <div class="controls-right">
+                            <span class="icon">
+                                <i class="material-icon auto-play"></i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons picture_in_picture"> picture_in_picture_alt</i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons settingsBtn"> settings</i>
+                            </span>
+                            <span class="icon">
+                                <i class="material-icons fullscreen"> fullscreen</i>
+                            </span>
+                        </div> 
+                    </div>                   
+                </div>
+                <div id="settings">
+                    <div class="playback">
+                        <span>Playback speed</span>
+                        <ul>
+                            <li data-speed="0.25">0.25</li>
+                            <li data-speed="0.50">0.50</li>
+                            <li data-speed="0.75">0.75</li>
+                            <li data-speed="1" class="active">Normal</li>
+                            <li data-speed="1.25">1.25</li>
+                            <li data-speed="01.50">1.50</li>
+                            <li data-speed="1.75">1.75</li>
+                            <li data-speed="2">2</li>
+                        </ul>
+                    </div>
+                </div>
+            
+            </div>
+            
+        </div>
+    </section>
+    <footer>
+        <span>Copyright &copy; 2021 <a href="www.youtube.com/c/STech04">S-Tech04</a> | All rights resevered</span>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
